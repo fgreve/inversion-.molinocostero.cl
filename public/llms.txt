@@ -1,0 +1,13 @@
+# Inversion en la Industria del Cannabis
+
+> Inversion en la Industria del Cannabis — portal educativo del ecosistema molinocostero.cl.
+
+## Paginas principales
+- https://inversion.molinocostero.cl/: Landing con definicion, resumen citable y contexto principal.
+- https://inversion.molinocostero.cl/faq: Preguntas frecuentes con respuestas autocontenidas.
+- https://inversion.molinocostero.cl/sobre-nosotros: Sobre el sitio y el ecosistema Molino Costero.
+
+## Datos clave
+- Parte del ecosistema molinocostero.cl (40+ subdominios especializados).
+- Contenido en espanol, orientado a publico chileno y latinoamericano.
+- Revisado editorialmente por el Comite Editorial de Molino Costero.
